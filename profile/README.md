@@ -1,45 +1,33 @@
-[English](README.en.md) | **Русский**
-
 <img src="https://raw.githubusercontent.com/freeCADelka/.github/main/brand/freecadelka.svg" width="420" alt="freeCADelka" />
 
-# Инженеры создают. ИИ помогает. Сообщество совершенствует.
+# freeCADelka
 
-freeCADelka — открытая инженерная экосистема для строительного проектирования.
-Мы помогаем инженерам, в том числе без опыта программирования, создавать с ИИ полезные приложения,
-публиковать исходный код, совершенствовать решения вместе и бесплатно использовать официальные разработки.
+**Engineers create. AI assists. The community improves.**
 
-Для конструкторов, архитекторов, проектировщиков сетей, BIM-специалистов, геотехников, сметчиков,
-организаторов строительства, разработчиков и студентов. Приложения, автоматизация CAD/BIM,
-расчётные библиотеки, плагины, скрипты, MCP-серверы и навыки ИИ получают общие правила качества.
+An open engineering ecosystem that helps civil engineering specialists build, share and improve software
+through AI-assisted development. Engineers without programming experience can contribute domain knowledge,
+examples and validation, while developers and maintainers help turn practical needs into reviewed tools.
 
-**Сейчас: первоначальное развёртывание. Независимые проверяющие не назначены,
-официальных инженерных допусков нет.**
+We welcome structural and MEP engineers, architects, BIM and geotechnical specialists, estimators,
+construction planners, students and software developers. Applications, calculation libraries, plugins,
+automation scripts, MCP servers and AI skills share common metadata, contribution and security rules.
 
-[Каталог](https://github.com/freeCADelka/hub) · [Шаблон приложения](https://github.com/freeCADelka/app-template)
-· [Безопасность и аудитор](https://github.com/freeCADelka/security)
+[Catalog](https://github.com/freeCADelka/hub/blob/main/README.en.md)
+· [Flagship toolbox](https://github.com/freeCADelka/scad_lira)
+· [Application template](https://github.com/freeCADelka/app-template)
+· [Security](https://github.com/freeCADelka/security/blob/main/README.en.md)
+· [Contribute](https://github.com/freeCADelka/hub/blob/main/CONTRIBUTING.en.md).
 
-## Направления
+Directions include structural, concrete, steel, timber, architecture, geotechnical, HVAC, water, electrical,
+fire safety, BIM, estimating, construction, surveying, standards, documentation, integrations, AI skills
+and utilities. A project may belong to several directions.
 
-Строительные конструкции, КР · Железобетонные конструкции, КЖ · Металлические конструкции, КМ · Деревянные конструкции · Архитектурное проектирование, АР · Геотехника, основания и фундаменты · Отопление, вентиляция, кондиционирование · Водоснабжение и канализация · Электроснабжение · Пожарная безопасность · BIM, IFC и информационное моделирование · Сметы и стоимость строительства · Организация строительства, ПОС, ППР · Геодезия · Работа с нормативной документацией · Автоматизация документации · Интеграции с инженерным ПО · Навыки и инструменты для ИИ-агентов · Универсальные вспомогательные инструменты
+Current stage: owner-approved Bootstrap; independent reviewers are not yet appointed. Model Converter and
+Smart Mesher are experimental Windows previews, with public source and documented limitations. No independent
+engineering admission or OpenAI support is claimed. Project data stays local by default, telemetry is off,
+and software tests do not replace professional engineering responsibility.
 
-## Присоединиться
-
-Начните с [инструкции участника](https://github.com/freeCADelka/hub/blob/main/docs/getting-started.md).
-Предложите инженерную задачу, синтетический пример, документацию или тест.
-Для приложения создайте репозиторий из шаблона, попросите ИИ прочитать AGENTS.md,
-подготовьте ТЗ, архитектуру, исходники, тесты, паспорт и ограничения. Изменения проходят fork → PR → ревью.
-
-[Предложить проект](https://github.com/freeCADelka/hub/issues/new/choose)
-· [Обсуждения](https://github.com/freeCADelka/hub/discussions) (после включения).
-Флагман: [scad_lira](https://github.com/jatvardur28/scad_lira), перенесён штатно с сохранением истории; приложения остаются Preview.
-
-## Доверие и лицензии
-
-Конфиденциальные проектные данные обрабатываются локально. Не загружайте их в публичные задачи
-или облачный ИИ без согласия. Тесты не заменяют инженерную верификацию и ответственность проектировщика.
-[Правила безопасности](https://github.com/freeCADelka/security/blob/main/SECURITY.md).
-Новые разработки — Apache-2.0; права на существующие проекты проверяются отдельно.
-Официальные приложения бесплатны. Использование конкретного поставщика ИИ не требуется.
-
-freeCADelka — независимый проект. Официальная связь с FreeCAD, ЛИРА, SCAD, Autodesk и другими
-производителями не заявляется; их логотипы не используются.
+Official distributions are free; original materials use Apache-2.0. Work through forks and PRs, read AGENTS.md,
+prepare requirements/tests/metadata/limitations with AI, and seek independent review. Suggest real projects
+through hub Issues and Discussions. Future integrations may include IFC, FreeCAD, OpenSees and CalculiX.
+The project is independent and claims no affiliation with commercial software vendors or OpenAI.
