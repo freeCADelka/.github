@@ -1,4 +1,4 @@
-**English** | [Русский](README.md)
+<img src="https://raw.githubusercontent.com/freeCADelka/.github/main/brand/freecadelka.svg" width="420" alt="freeCADelka" />
 
 # freeCADelka
 

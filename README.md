@@ -1,3 +1,3 @@
-# Сообщество freeCADelka
+# freeCADelka community
 
-[Публичный профиль](profile/README.md), общие правила участия, безопасности и работы с ИИ. Лицензия Apache-2.0.
+[Public profile](profile/README.md), shared contribution policies, security guidance and AI-assisted development instructions. Licensed under Apache-2.0.

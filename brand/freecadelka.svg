@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="180" viewBox="0 0 840 180" role="img" aria-labelledby="title desc">
-  <title id="title">freeCADelka</title><desc id="desc">Открытая конструкция из соединённых узлов</desc>
+  <title id="title">freeCADelka</title><desc id="desc">An open structural frame with connected nodes</desc>
   <rect width="840" height="180" rx="24" fill="#102a43"/>
   <g stroke="#55d6be" stroke-width="6" fill="none" stroke-linejoin="round">
     <path d="M40 132V48H124V132H40L124 48M40 90H124"/>
   </g>
   <g fill="#f0f7ff"><circle cx="40" cy="48" r="7"/><circle cx="124" cy="48" r="7"/><circle cx="40" cy="132" r="7"/><circle cx="124" cy="132" r="7"/></g>
   <text x="162" y="104" font-family="Arial, sans-serif" font-size="62" font-weight="600" fill="#f0f7ff">freeCADelka</text>
-  <text x="165" y="139" font-family="Arial, sans-serif" font-size="19" fill="#a9becf">Открытая инженерная экосистема</text>
+  <text x="165" y="139" font-family="Arial, sans-serif" font-size="19" fill="#a9becf">Open engineering ecosystem</text>
 </svg>
